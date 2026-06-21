@@ -1,0 +1,31 @@
+invoice_id,invoice_date,seller_entity_id,seller_country,buyer_name,buyer_country,buyer_vat_id,buyer_type,transaction_type,invoice_format,net_amount,vat_rate,vat_amount,vat_treatment,reporting_channel,mandatory_fields_complete,ship_from_country,ship_to_country,po_number,customer_master_match,platform_indicator,oss_ioss_scheme_id,notes
+INV-2026-0001,2026-01-08,NL01,NL,Bayern Components GmbH,DE,DE129873456,B2B,Goods,Peppol BIS 3.0,45000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,NL,DE,PO-77451,Yes,No,,Intra-EU B2B goods sale; structured invoice ready.
+INV-2026-0002,2026-01-10,DE01,DE,Amsterdam Retail BV,NL,NL812345678B01,B2B,Services,Structured XML,18500,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-23219,Yes,No,,Intra-EU B2B service; no logistics fields required.
+INV-2026-0003,2026-01-12,ES01,ES,Barcelona Hotels SA,ES,ESB12345678,B2B,Services,Facturae XML,9800,0.21,2058.0,Domestic VAT,Local e-invoice portal,Yes,,,PO-18776,Yes,No,,Domestic Spanish B2B service.
+INV-2026-0004,2026-01-15,NL01,NL,Lyon Retail SAS,FR,,B2B,Goods,PDF,76000,0.0,0.0,Reverse charge,ERP only,No,NL,FR,,No,No,,Missing VAT ID and unstructured invoice.
+INV-2026-0005,2026-01-17,FR01,FR,Milano Energia SRL,IT,IT04598760155,B2B,Goods,PDF,125000,0.2,25000.0,Domestic VAT,ERP only,No,FR,,PO-12544,Yes,No,,Wrong VAT treatment for intra-EU B2B and missing ship-to.
+INV-2026-0006,2026-01-19,IT01,IT,Warsaw Machines Sp. z o.o.,PL,PL5250007422,B2B,Goods,FatturaPA XML,35000,0.0,0.0,Reverse charge,Local e-invoice portal,Yes,IT,PL,PO-14478,Yes,No,,Structured invoice but not yet mapped to ViDA reporting channel.
+INV-2026-0007,2026-01-22,PL01,PL,Dutch Consumer,NL,,B2C,B2C E-commerce,PDF,9500,0.21,1995.0,OSS,ERP only,No,PL,NL,,No,No,,OSS scheme ID missing.
+INV-2026-0008,2026-01-25,NL01,NL,Madrid Distribution SL,ES,ESB98765432,B2B,Goods,EDI,88000,0.0,0.0,Reverse charge,SAF-T,Yes,,ES,PO-90012,Yes,No,,Goods flow missing ship-from country.
+INV-2026-0009,2026-01-27,DE01,DE,Copenhagen Labs ApS,DK,DK30567890,B2B,Services,Structured XML,22000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-33771,No,No,,Customer master name/address mismatch.
+INV-2026-0010,2026-01-29,ES01,ES,Portugal Trade Lda,PT,PT501234567,B2B,Goods,PDF,155000,0.0,0.0,Reverse charge,ERP only,No,ES,PT,,Yes,No,,High-value intra-EU B2B with incomplete reporting data.
+INV-2026-0011,2026-02-03,FR01,FR,Belgian Manufacturing NV,BE,BE0412345678,B2B,Services,Structured XML,40000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-44992,Yes,No,,Ready transaction.
+INV-2026-0012,2026-02-07,IT01,IT,Greek Consumer,GR,,B2C,B2C E-commerce,Structured XML,4200,0.24,1008.0,OSS,Local e-invoice portal,Yes,IT,GR,,Yes,No,OSS-IT-001,B2C OSS transaction with scheme ID.
+INV-2026-0013,2026-02-09,NL01,NL,UK Services Ltd,GB,GB123456789,B2B,Services,PDF,27000,0.0,0.0,Outside scope,ERP only,No,,,,Yes,No,,Non-EU customer; still has data quality gaps.
+INV-2026-0014,2026-02-13,DE01,DE,Vienna Mobility GmbH,AT,ATU12345678,B2B,Platform facilitation,Structured XML,51000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-77812,Yes,Yes,,Platform economy transaction; process needs review.
+INV-2026-0015,2026-02-15,ES01,ES,Munich Software GmbH,DE,DE812345678,B2B,Services,EDI,67500,0.0,0.0,Reverse charge,SAF-T,Yes,,,PO-55671,Yes,No,,Needs mapping to DRR-ready channel.
+INV-2026-0016,2026-02-19,PL01,PL,Prague Parts s.r.o.,CZ,,B2B,Goods,KSeF XML,111000,0.0,0.0,Reverse charge,Local e-invoice portal,No,PL,CZ,PO-29331,No,No,,Missing VAT ID and master data issues.
+INV-2026-0017,2026-02-21,FR01,FR,Irish MedTech Ltd,IE,IE6388047V,B2B,Goods,Structured XML,93000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,FR,IE,PO-92356,Yes,No,,Ready transaction.
+INV-2026-0018,2026-02-24,IT01,IT,Lisbon Retail SA,PT,PT512345678,B2B,Goods,PDF,64000,0.22,14080.0,Domestic VAT,ERP only,No,IT,PT,,Yes,No,,VAT treatment mismatch and unstructured invoice.
+INV-2026-0019,2026-02-27,NL01,NL,Swiss Pharma AG,CH,CHE123456789,B2B,Goods,Structured XML,145000,0.0,0.0,Export,ERP only,Yes,NL,CH,PO-44102,Yes,No,,Export outside EU; high value but reporting scope differs.
+INV-2026-0020,2026-03-02,DE01,DE,Stock transfer - Poland warehouse,PL,PL5250007422,Internal,Stock movement,EDI,78000,0.0,0.0,Call-off stock / transfer,SAF-T,Yes,DE,PL,ST-99801,Yes,No,,Stock movement; review single VAT registration impact.
+INV-2026-0021,2026-03-05,ES01,ES,UAE Customer LLC,AE,,B2B,Services,PDF,31500,0.0,0.0,Outside scope,ERP only,No,,,,No,No,,Non-EU service with data quality gaps.
+INV-2026-0022,2026-03-08,PL01,PL,Romania Components SRL,RO,RO12345678,B2B,Goods,Structured XML,52000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,PL,RO,PO-43990,Yes,No,,Ready transaction.
+INV-2026-0023,2026-03-11,FR01,FR,Stockholm Services AB,SE,SE556123456701,B2B,Services,PDF,87500,0.0,0.0,Reverse charge,ERP only,No,,,PO-23001,Yes,No,,Scoped but not digitally ready.
+INV-2026-0024,2026-03-15,IT01,IT,Belgian Consumer,BE,,B2C,B2C E-commerce,PDF,11800,0.21,2478.0,OSS,ERP only,No,IT,BE,,No,No,OSS-IT-001,OSS data present but invoice/master data weak.
+INV-2026-0025,2026-03-17,NL01,NL,Helsinki Data Oy,FI,FI12345678,B2B,Services,Peppol BIS 3.0,24500,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-44178,Yes,No,,Ready transaction.
+INV-2026-0026,2026-03-21,DE01,DE,Sofia Trade EOOD,BG,BG123456789,B2B,Goods,PDF,108000,0.0,0.0,Reverse charge,ERP only,No,DE,BG,,No,No,,High-value transaction with multiple data gaps.
+INV-2026-0027,2026-03-23,ES01,ES,Paris Marketplace SAS,FR,FR40303265045,B2B,Platform facilitation,Structured XML,36000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-88551,Yes,Yes,,Platform economy transaction; monitor deemed supplier logic.
+INV-2026-0028,2026-03-26,PL01,PL,Budapest Industrial Kft,HU,HU12345678,B2B,Goods,Structured XML,57000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,PL,HU,PO-77883,Yes,No,,Ready transaction.
+INV-2026-0029,2026-03-29,FR01,FR,Luxembourg Consulting SARL,LU,,B2B,Services,Structured XML,23000,0.0,0.0,Reverse charge,ViDA DRR-ready,Yes,,,PO-87210,No,No,,VAT ID missing despite structured channel.
+INV-2026-0030,2026-03-31,IT01,IT,Malta Supplies Ltd,MT,MT12345678,B2B,Goods,FatturaPA XML,99000,0.0,0.0,Reverse charge,Local e-invoice portal,Yes,IT,MT,PO-22004,Yes,No,,Structured locally; mapping to EU DRR to assess.

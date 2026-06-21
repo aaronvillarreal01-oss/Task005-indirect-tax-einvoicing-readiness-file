@@ -1,0 +1,16 @@
+customer_id,buyer_name,country,vat_id,buyer_type,default_invoice_format,e_invoicing_enabled,master_data_status
+CUST-001,Bayern Components GmbH,DE,DE129873456,B2B,Peppol BIS 3.0,Yes,Clean
+CUST-002,Amsterdam Retail BV,NL,NL812345678B01,B2B,Structured XML,Yes,Clean
+CUST-003,Barcelona Hotels SA,ES,ESB12345678,B2B,Facturae XML,Yes,Clean
+CUST-004,Lyon Retail SAS,FR,,B2B,PDF,No,Incomplete
+CUST-005,Milano Energia SRL,IT,IT04598760155,B2B,PDF,No,Needs remediation
+CUST-006,Warsaw Machines Sp. z o.o.,PL,PL5250007422,B2B,FatturaPA XML,Partial,Clean
+CUST-007,Dutch Consumer,NL,,B2C,PDF,No,Incomplete
+CUST-008,Madrid Distribution SL,ES,ESB98765432,B2B,EDI,Partial,Clean
+CUST-009,Copenhagen Labs ApS,DK,DK30567890,B2B,Structured XML,Yes,Address mismatch
+CUST-010,Portugal Trade Lda,PT,PT501234567,B2B,PDF,No,Needs remediation
+CUST-011,UK Services Ltd,GB,GB123456789,B2B,PDF,No,Partial
+CUST-012,Vienna Mobility GmbH,AT,ATU12345678,B2B,Structured XML,Yes,Clean
+CUST-013,Prague Parts s.r.o.,CZ,,B2B,KSeF XML,Partial,Incomplete
+CUST-014,Irish MedTech Ltd,IE,IE6388047V,B2B,Structured XML,Yes,Clean
+CUST-015,Sofia Trade EOOD,BG,BG123456789,B2B,PDF,No,Needs remediation

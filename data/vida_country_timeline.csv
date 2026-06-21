@@ -1,0 +1,8 @@
+country,eu_member_state,domestic_e_invoicing_status,local_drr_status,vida_cross_border_drr_start,notes,source_reference
+EU,N/A,ViDA package,Cross-border DRR based on e-invoicing,2030-07-01,Project uses this as the readiness horizon for cross-border B2B invoice controls.,https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en
+NL,Yes,B2G structured invoicing in scope; B2B landscape evolving,Prepare for EU DRR alignment,2030-07-01,Demo timeline only; verify local rules before real-life use.,https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en
+DE,Yes,B2B e-invoicing transition expected before EU DRR horizon,Prepare local and EU mappings,2030-07-01,Demo data for control design.,https://www.consilium.europa.eu/en/policies/digital-taxation/
+ES,Yes,Domestic digital reporting/e-invoicing developments,Local portal + EU DRR mapping,2030-07-01,Demo data for control design.,https://taxation-customs.ec.europa.eu/news/vat-digital-age-2026-work-programme-available-2026-05-22_en
+FR,Yes,Domestic e-invoicing roadmap exists,Local and EU DRR mapping required,2030-07-01,Demo data for control design.,https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en
+IT,Yes,Advanced domestic e-invoicing environment,Cross-border mapping to EU DRR still relevant,2030-07-01,Demo data for control design.,https://www.consilium.europa.eu/en/policies/digital-taxation/
+PL,Yes,Local e-invoicing/digital reporting transition,Prepare local and EU mappings,2030-07-01,Demo data for control design.,https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en

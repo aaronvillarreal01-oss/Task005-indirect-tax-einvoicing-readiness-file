@@ -1,0 +1,7 @@
+entity_id,entity_name,country,local_vat_registration,oss_registration,e_invoicing_status,default_reporting_model,tax_owner,priority
+NL01,NL Trading BV,NL,NL812345678B01,OSS-NL-001,Partial,ERP + SAF-T,Indirect Tax Manager,High
+DE01,DE Services GmbH,DE,DE123456789,,Partial,ERP + local returns,German Tax Lead,Medium
+ES01,ES Digital SL,ES,ESB12345678,OSS-ES-001,Advanced,Local e-invoice portal,Iberia Tax Lead,Medium
+FR01,FR Distribution SAS,FR,FR40303265045,,Early stage,ERP only,France Finance Controller,High
+IT01,IT Manufacturing SRL,IT,IT04598760155,OSS-IT-001,Advanced domestic / partial cross-border,Local e-invoice portal,Italy Tax Lead,Medium
+PL01,PL Logistics Sp. z o.o.,PL,PL5250007422,,Partial,Local e-invoice portal + SAF-T,CEE Tax Lead,High

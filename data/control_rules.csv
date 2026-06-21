@@ -1,0 +1,12 @@
+control_id,control_name,risk_area,severity,trigger_logic,recommended_action
+VDR-001,Missing customer VAT ID,Master data,High,Cross-border EU B2B transaction where buyer VAT ID is blank.,Update customer master data and validate VAT ID before invoice release.
+VDR-002,Missing buyer or seller country,Master data,High,Seller country or buyer country is blank.,Block invoice posting until mandatory country fields are populated.
+VDR-003,Cross-border B2B not mapped for digital reporting,Digital reporting readiness,High,EU cross-border B2B transaction not using a DRR-ready reporting channel.,Map transaction type to e-invoicing/DRR reporting flow and ERP fields.
+VDR-004,Reverse charge mismatch,VAT treatment,Critical,EU cross-border B2B transaction not treated as reverse charge or showing VAT amount.,Review VAT determination logic and tax code mapping.
+VDR-005,Mandatory invoice fields incomplete,Invoice data quality,High,Mandatory fields flag is No.,Complete mandatory invoice fields before invoice dispatch.
+VDR-006,Customer master data mismatch,Master data,Medium,Customer master match flag is No.,"Reconcile customer name, address, country, and VAT registration data."
+VDR-007,Non-structured invoice format,E-invoicing readiness,Medium,Scoped transaction is issued in PDF/manual format instead of structured e-invoice.,Move scoped customers to structured XML/Peppol/local e-invoice format.
+VDR-008,OSS/IOSS scheme data incomplete,Special schemes,Medium,B2C e-commerce or OSS/IOSS transaction has missing scheme ID.,Maintain OSS/IOSS scheme ID and reporting attributes in ERP.
+VDR-009,Platform economy exposure,Platform economy,Medium,Platform indicator is Yes.,Review deemed supplier/platform VAT responsibilities and documentation.
+VDR-010,High-value invoice with incomplete reporting data,Governance escalation,Critical,"Invoice value exceeds EUR 100,000 and key reporting data is incomplete.",Escalate to tax owner before month-end close.
+VDR-011,Goods movement logistics fields incomplete,Logistics data,Medium,Goods transaction with missing ship-from or ship-to country.,Align logistics and tax data sources before digital reporting submission.
